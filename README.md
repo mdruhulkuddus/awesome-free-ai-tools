@@ -287,6 +287,8 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 
 ## Meeting notes & transcription
 
+- **[Record to Notes](https://recordtonotes.com/)** — Transcribes audio and video on-device in the browser. | Free: unlimited local transcription, up to 10 files at once; no signup | Best for: private recording transcription | Catch: local jobs require the page open and smaller models can struggle with noisy audio.
+
 - **[Fathom](https://fathom.video)** — The most generous free meeting AI: unlimited recordings and transcription on Zoom, Meet and Teams. | Free: unlimited transcripts; AI summaries capped (~5/month) | Best for: heavy meeting days on a budget | Catch: more summaries need Premium ($15–19/mo).
 - **[Granola](https://www.granola.ai)** — Bot-free notetaker that captures system audio locally and enhances your own notes. | Free: 25 meetings | Best for: people who hate bots in their calls | Catch: 25-meeting cap, then from $18/mo.
 - **[Meetily Community](https://meetily.ai)** — Open-source, fully local meeting notes with local Whisper. | Free: MIT, self-hosted, bot-free | Best for: HIPAA/GDPR or privacy-first teams | Catch: you need local compute and setup effort.
