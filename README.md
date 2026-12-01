@@ -335,6 +335,8 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 
 ## Image generation
 
+- **[PicYep](https://picyep.com/)** — AI image and short-video generator: prompt or photo in, realistic images, edits, GIF/SVG and short clips out. | Free: credits on signup, no card | Best for: fast social and product visuals | Catch: watermark on free tier.
+
 - **[Gemini (Nano Banana)](https://gemini.google.com)** — Google's image generation and editing model, best free photorealism and character consistency. | Free: included in Gemini Free | Best for: most people — best overall free quality | Catch: SynthID watermark; caps unpublished.
 - **[ChatGPT Images (GPT Image 2.5)](https://chatgpt.com)** — Conversational generation and editing with the best text-in-image accuracy. | Free: a few images per day | Best for: iterative conversational editing | Catch: very low daily cap on free.
 - **[Microsoft Designer / Bing Image Creator](https://www.bing.com/images/create)** — DALL-E 3 + MAI-Image-1. | Free: unlimited (15 fast boosts/day, then slower) | Best for: everyday creators | Catch: strict safety filters; Microsoft account required.
