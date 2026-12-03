@@ -358,6 +358,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Krea Edit](https://www.krea.ai/edit)** — Inpaint, outpaint and style transfer with Flux Kontext and Nano Banana. | Free: daily compute units | Best for: multi-model comparison | Catch: free outputs are non-commercial.
 - **[Cleanup.pictures](https://cleanup.pictures)** — One-click object and watermark removal. | Free: 720p web version | Best for: quick fixes | Catch: HD paywalled.
 - **[Upscale.media](https://www.upscale.media)** — Quick 4× upscaler with face enhancement. | Free: limited daily | Best for: mobile upscales | Catch: watermark on some exports.
+- **[Paletoo](https://paletoo.com/)** — Browser design editor whose background removal, retouch, 2×/4× upscale and image-to-vector run on your device. | Free: the whole editor and every export, no watermark, no account | Best for: social posts and posters with a cut-out photo | Catch: AI image generation will need paid credits; no native mobile app.
 
 ---
 
