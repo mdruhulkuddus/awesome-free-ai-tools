@@ -572,6 +572,7 @@ Model Context Protocol is how assistants connect to tools — new in 2025, now s
 - **[FastMCP](https://gofastmcp.com)** — Python framework for building MCP servers fast. | Free: open source | Best for: building custom servers | Catch: Python-only.
 - **[MCP Inspector](https://github.com/modelcontextprotocol/inspector)** — Official debugging UI for MCP servers. | Free: open source | Best for: MCP developers | Catch: dev-only tool.
 - **[Smithery](https://smithery.ai)** — Registry and hosting for MCP servers. | Free: free browsing and installs | Best for: discovering servers | Catch: third-party server quality and safety vary widely.
+- **[FairValid MCP](https://fairvalid.com/en/help/mcp)** — Lets an authorized AI workflow verify user-provided email lists and retrieve job results. | Free: 300 shared credits monthly; Valid/Invalid verification uses one credit each | Best for: checking address quality before using a list | Catch: account and OAuth or API key required; proprietary hosted service, not a self-hosted verifier; FairMatch shares the allowance.
 
 ---
 
