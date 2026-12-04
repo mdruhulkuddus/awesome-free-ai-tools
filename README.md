@@ -636,6 +636,7 @@ Agents that see your screen and control the mouse and keyboard — distinct from
 - **[ZeroGPT](https://www.zerogpt.com)** — Unlimited scans with DeepAnalyse. | Free: unlimited, ~15K chars/scan | Best for: quick bulk checks | Catch: independent 2026 testing found 73.8% accuracy and a 20.5% false-positive rate.
 - **[Grammarly AI Humanizer](https://www.grammarly.com/ai-humanizer)** — Rewrites AI-heavy text to read naturally. | Free: basic web humanizer free (~3 rewrites/day) | Best for: smoothing stiff drafts | Catch: Grammarly says it isn't for bypassing detectors; text may be used for training.
 - **[Copyleaks](https://copyleaks.com/ai-content-detector)** — Enterprise-grade AI and plagiarism detection. | Free: limited trial scans | Best for: institutions evaluating | Catch: the real free tier is thin.
+- **[EndSchool](https://endschool.today)** — AI humanizer and detector that shows proof on every result: a real detector's verdict, saved screenshots, and meaning-change notes. | Free: 3 runs free, then 3 or 7 days up to 800 words | Best for: students who need verified proof their text passes | Catch: free tier is time-limited after the initial runs.
 
 > **No AI detector is reliable enough to accuse anyone.** Treat results as signal, never proof.
 
