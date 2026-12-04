@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -2291,6 +2291,14 @@
           "free": "Free browsing and installs",
           "bestFor": "Discovering servers",
           "catch": "Third-party server quality and safety vary widely."
+        },
+        {
+          "name": "FairValid MCP",
+          "url": "https://fairvalid.com/en/help/mcp",
+          "description": "Lets an authorized AI workflow verify user-provided email lists and retrieve job results.",
+          "free": "300 shared credits monthly; Valid/Invalid verification uses one credit each",
+          "bestFor": "Checking address quality before using a list",
+          "catch": "Account and OAuth or API key required; proprietary hosted service, not a self-hosted verifier; FairMatch shares the allowance."
         }
       ]
     },
