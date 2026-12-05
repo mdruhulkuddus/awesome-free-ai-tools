@@ -396,6 +396,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Meta MusicGen / AudioCraft](https://github.com/facebookresearch/audiocraft)** — Open-weight instrumental generation. | Free: open source, unlimited self-hosted | Best for: developers | Catch: non-commercial weights licence; needs a GPU.
 - **[Riffusion](https://www.riffusion.com)** — Full songs with stems and inpainting. | Free: daily credits, royalty-free outputs | Best for: quick licensed tracks | Catch: vocal quality trails Suno; product is rebranding.
 - **[Boomy](https://boomy.com)** — Three-click songs with one-click Spotify distribution. | Free: limited daily songs | Best for: beginners chasing micro-royalties | Catch: Boomy takes a royalty cut.
+- **[Make Me Rap](https://makemerap.com)** — Free browser AI rap lyrics generator, rap battle mode, syllable/rhyme counter, and 16-step beat maker. | Free: 4 browser rap tools completely free with no login | Best for: practicing rap cadence, rhyme density, and beats | Catch: optional custom 15s lip-synced photo rap video gift is $9.99 one-time.
 - ⚠️ **Udio** — **downloads disabled on every plan since Oct 2025** (UMG settlement) and still off. You can generate and stream but cannot export anything. Fails "usable for real work" — use Suno or local models.
 
 ---
