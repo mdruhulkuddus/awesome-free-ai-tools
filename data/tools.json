@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -1242,6 +1242,14 @@
           "free": "HD downloads available",
           "bestFor": "E-commerce and bulk product shots",
           "catch": "Inconsistent on fine hair."
+        },
+        {
+          "name": "XGC Background Remover",
+          "url": "https://xgc.ai/tools/background-remover/",
+          "description": "Browser background remover that runs BiRefNet-lite on the device, then lets you keep a transparent cutout or drop in a solid color or a custom image.",
+          "free": "No account, no watermark, up to 4 images per session and 20 MB each",
+          "bestFor": "Product photos and cutouts you would rather not upload",
+          "catch": "The on-device model has to download on first local use; a limited first-image Cloudflare path is only available when capacity remains; JPG export flattens transparency onto white."
         },
         {
           "name": "Adobe Firefly Generative Fill",
