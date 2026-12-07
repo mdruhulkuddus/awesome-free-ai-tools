@@ -306,6 +306,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper)** — Native Mac app wrapping Whisper. | Free: unlimited with Tiny/Base/Small models | Best for: drag-and-drop Mac transcription | Catch: larger models are a one-time paid upgrade (~$29–79).
 - **[Buzz](https://github.com/chidiwilliams/buzz)** — Open-source desktop Whisper for Windows, macOS and Linux. | Free: free, fully offline | Best for: cross-platform local transcription | Catch: basic UI.
 - **[TurboScribe](https://turboscribe.ai)** — Whisper Large v3 in a web app. | Free: 3 files/day, 30-min cap each | Best for: occasional transcription without installing anything | Catch: daily cap.
+- **[DictJet](https://dictjet.com/)** — Browser-based English audio and video transcription to text, SRT, and VTT subtitles without uploading the full source file. | Free: first 30 min/file, up to 3 files/day, no signup | Best for: quick browser transcription without account setup | Catch: finished English recordings only (no live calls or speaker labels).
 
 ---
 
