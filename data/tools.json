@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -995,6 +995,14 @@
           "free": "3 files/day, 30-min cap each",
           "bestFor": "Occasional transcription without installing anything",
           "catch": "Daily cap."
+        },
+        {
+          "name": "DictJet",
+          "url": "https://dictjet.com/",
+          "description": "Browser-based English audio and video transcription to text, SRT, and VTT subtitles without uploading the full source file.",
+          "free": "First 30 min/file, up to 3 files/day, no signup",
+          "bestFor": "Quick browser transcription without account setup",
+          "catch": "Finished English recordings only (no live calls or speaker labels)."
         }
       ]
     },
