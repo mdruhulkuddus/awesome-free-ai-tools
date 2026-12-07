@@ -345,6 +345,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Adobe Firefly](https://firefly.adobe.com)** — Trained on licensed content with Content Credentials. | Free: ~25 generative credits/month | Best for: commercial and client work | Catch: stingy free limits.
 - **[Perchance AI](https://perchance.org/ai-text-to-image-generator)** — Truly unlimited, no account, no watermark. | Free: unlimited | Best for: casual use and fast drafts | Catch: older model quality; ad-supported.
 - **[NightCafe](https://creator.nightcafe.studio)** — Community platform with SD, Flux and earnable credits. | Free: daily + earnable credits | Best for: hobbyists | Catch: best models paywalled.
+- **[PicYep](https://picyep.com/)** — Browser-based AI photo and video studio that keeps one reference face consistent across every generated shot. | Free: a few guest generations per day, plus a free account tier with no card | Best for: consistent portraits, avatars and product shots | Catch: watermark-free downloads and Pro models need a paid pack.
 
 ---
 
