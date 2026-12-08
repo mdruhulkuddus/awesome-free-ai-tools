@@ -573,6 +573,8 @@ Model Context Protocol is how assistants connect to tools — new in 2025, now s
 - **[MCP Inspector](https://github.com/modelcontextprotocol/inspector)** — Official debugging UI for MCP servers. | Free: open source | Best for: MCP developers | Catch: dev-only tool.
 - **[Smithery](https://smithery.ai)** — Registry and hosting for MCP servers. | Free: free browsing and installs | Best for: discovering servers | Catch: third-party server quality and safety vary widely.
 
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed MCP servers, Claude Code plugin, and Agent Skill for prepaid spend-only virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints. | Free: open source (MIT) + free keyless hosted docs MCP (`https://imbawallet.com/mcp/docs`) | Best for: safe AI agent commerce & prepaid spend workflows
+
 ---
 
 ## AI observability & evals
