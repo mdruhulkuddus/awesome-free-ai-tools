@@ -678,7 +678,7 @@ Agents that see your screen and control the mouse and keyboard — distinct from
 - **[AlsoAsked](https://alsoasked.com)** — People-Also-Ask query-fan-out tree visualizer. | Free: 3 searches/day, no card | Best for: GEO and AI-search content planning | Catch: daily cap.
 - **[AnswerThePublic](https://answerthepublic.com)** — Question-cluster visualizer. | Free: 3 daily credits | Best for: brainstorming topical clusters | Catch: paid for volume.
 - **[Copy.ai](https://www.copy.ai)** — GTM content generator. | Free: 2,000 chat words/month + 200 workflow credits | Best for: short marketing copy | Catch: enterprise pivot.
-- **[Pipeyield](https://pipeyield.com/claude)** — AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding. | Free: one Google Ads account, chosen during the 14-day trial, gets one free review a month; free lookups in Claude up to 15 a month and 10 a day | Best for: PPC freelancers and agencies | Catch: the free plan covers one account.
+- **[Pipeyield](https://pipeyield.com/claude)** — AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding. | Free: one Google Ads account, chosen during the 14-day trial, gets 300 free operations a month (a Claude lookup uses 1, a review in Pipeyield uses 150); up to 200 Claude lookups a day | Best for: PPC freelancers and agencies | Catch: the free plan covers one account.
 - **[Writesonic Free](https://writesonic.com)** — SEO and GEO content platform. | Free: ~10,000 words/month | Best for: light blogging | Catch: the free tier has shrunk.
 
 > ⚠️ **Frase, Surfer SEO and Keyword Insights** have **no real free tier** — trials only.
