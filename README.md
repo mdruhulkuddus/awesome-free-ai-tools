@@ -582,6 +582,7 @@ Model Context Protocol is how assistants connect to tools — new in 2025, now s
 - **[DeepEval](https://github.com/confident-ai/deepeval)** — Pytest-style LLM evaluation. | Free: open source | Best for: Python teams with existing test suites | Catch: the hosted dashboard is paid.
 - **[Opik](https://www.comet.com/site/products/opik)** — Comet's open-source LLM observability. | Free: open source + free cloud tier | Best for: tracing and evals together | Catch: cloud tier has limits.
 - **[Brello](https://brello.app)** — AI API cost tracking by end user and feature for OpenAI, Anthropic, Google AI Studio and Vertex AI, so you can see which users and features drive the bill. | Free: 1 project, 3 team members, 10,000 SDK events per month, cost breakdown by user, feature and model, 7 days of request history | Best for: small SaaS and agent teams checking per-user margin before the invoice arrives | Catch: weekly spend reports and margin alerts are paid-plan only; four providers, no OpenRouter.
+
 ---
 
 ## Workflow automation & no-code AI
