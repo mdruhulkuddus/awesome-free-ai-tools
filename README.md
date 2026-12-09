@@ -432,6 +432,7 @@ Splitting a finished track into vocals, drums, bass and instruments. Mature, and
 - **[TripoSR / TRELLIS](https://github.com/microsoft/TRELLIS)** — MIT-licensed single-image-to-3D. | Free: open source | Best for: rapid prototyping | Catch: coarser mesh than Hunyuan; GPU needed.
 - **[Luma AI Genie](https://lumalabs.ai/genie)** — NeRF-based 3D capture from phone video. | Free: generous | Best for: digitizing real objects and scenes | Catch: photogrammetry — needs real video; Luma's focus has shifted to video.
 - **[Rodin (Hyper3D)](https://hyper3d.ai)** — Highest photorealistic quality with 4K PBR. | Free: ~10 credits | Best for: hero and marketing assets | Catch: tiny free allocation.
+- **[Mint Modeler](https://mint.gg/free-ai-3d-model-generator)** — Text-to-3D and image-to-3D GLB generator paired with 8,500+ free CC0 downloadable 3D models (`https://mint.gg/free-3d-models`). | Free: free CC0 library + starter generation credits | Best for: game devs, Three.js, and Blender workflows | No card required
 - **[Sloyd](https://www.sloyd.ai)** — Parametric, game-ready props. | Free: limited exports | Best for: standard low-poly game assets | Catch: template-based, not open generation.
 
 ---
