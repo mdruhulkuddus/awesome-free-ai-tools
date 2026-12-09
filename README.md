@@ -579,6 +579,7 @@ Model Context Protocol is how assistants connect to tools — new in 2025, now s
 ## AI observability & evals
 
 - **[promptfoo](https://www.promptfoo.dev)** — Open-source prompt evaluation and LLM red-teaming. | Free: MIT CLI | Best for: testing prompts in CI | Catch: config-heavy.
+- **[Mint 3D MCP Server](https://mint.gg/3d-mcp-server)** — Hosted remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) for AI 3D model generation and searching 8,500+ free CC0 GLB models from Claude Code, Cursor, and Codex. | Free: public tool discovery + free CC0 search | Best for: agentic 3D & WebGL workflows
 - **[Arize Phoenix](https://phoenix.arize.com)** — Open-source tracing and evaluation. | Free: self-hosted free | Best for: debugging RAG and agent pipelines | Catch: self-host to avoid cloud limits.
 - **[DeepEval](https://github.com/confident-ai/deepeval)** — Pytest-style LLM evaluation. | Free: open source | Best for: Python teams with existing test suites | Catch: the hosted dashboard is paid.
 - **[Opik](https://www.comet.com/site/products/opik)** — Comet's open-source LLM observability. | Free: open source + free cloud tier | Best for: tracing and evals together | Catch: cloud tier has limits.
