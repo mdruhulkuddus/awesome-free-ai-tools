@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -680,6 +680,14 @@
           "free": "Refreshes daily",
           "bestFor": "Steady low-volume writing",
           "catch": "Credits don't stockpile."
+        },
+        {
+          "name": "FakeComment",
+          "url": "https://fakecomment.net/fake-comment-writer",
+          "description": "Writes realistic TikTok, Instagram, YouTube or X comments from a topic or a TikTok link, for comment and live chat mockups.",
+          "free": "20 AI comment generations/day with no signup, plus unlimited PNG mockups without a watermark",
+          "bestFor": "Creators making skits, edits and comment overlays",
+          "catch": "Free videos stop at 15 seconds and carry a small corner watermark; 4K, longer videos without it, and commercial use (paid ads, client work) need Pro ($6.99/mo)."
         }
       ]
     },

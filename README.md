@@ -244,6 +244,7 @@ Browsers with AI built into the chrome itself — a genuinely new 2026 category.
 - **[Rytr](https://rytr.me)** — 40+ templates across 30+ languages. | Free: ~10,000 characters/month | Best for: short-form copy | Catch: low monthly cap.
 - **[Copy.ai Free](https://www.copy.ai)** — Marketing templates and GTM workflows. | Free: ~2,000 chat words/month + 200 one-time workflow credits | Best for: short marketing copy | Catch: the product is pivoting to enterprise.
 - **[TextCortex](https://textcortex.com)** — 20 *daily* creations with custom personas. | Free: refreshes daily | Best for: steady low-volume writing | Catch: credits don't stockpile.
+- **[FakeComment](https://fakecomment.net/fake-comment-writer)** — Writes realistic TikTok, Instagram, YouTube or X comments from a topic or a TikTok link, for comment and live chat mockups. | Free: 20 AI comment generations/day with no signup, plus unlimited PNG mockups without a watermark | Best for: creators making skits, edits and comment overlays | Catch: free videos stop at 15 seconds and carry a small corner watermark; 4K, longer videos without it, and commercial use (paid ads, client work) need Pro ($6.99/mo).
 
 ---
 
