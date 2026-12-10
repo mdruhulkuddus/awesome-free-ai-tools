@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -940,6 +940,14 @@
           "free": "Limited monthly transcripts via Chrome extension",
           "bestFor": "Google Meet power users",
           "catch": "AI summaries capped on free."
+        },
+        {
+          "name": "echo99",
+          "url": "https://www.echo99.app/",
+          "description": "Free AI call recorder and note taker for Mac.",
+          "free": "Recording, transcription and summaries",
+          "bestFor": "People who want call audio to stay on their Mac",
+          "catch": "Requires macOS 15+ and a one-time model download."
         }
       ]
     },
