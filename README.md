@@ -358,6 +358,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Krea Edit](https://www.krea.ai/edit)** — Inpaint, outpaint and style transfer with Flux Kontext and Nano Banana. | Free: daily compute units | Best for: multi-model comparison | Catch: free outputs are non-commercial.
 - **[Cleanup.pictures](https://cleanup.pictures)** — One-click object and watermark removal. | Free: 720p web version | Best for: quick fixes | Catch: HD paywalled.
 - **[Upscale.media](https://www.upscale.media)** — Quick 4× upscaler with face enhancement. | Free: limited daily | Best for: mobile upscales | Catch: watermark on some exports.
+- **[Visabildio](https://visabildio.de)** — AI biometric passport, ID, and visa photo editor & compliance checker (50+ countries, 300 DPI, GDPR auto-deletion). | Free: unlimited biometric compliance checker & preview | Best for: travelers, expats & visa applicants | Catch: 300 DPI & 4×6" print download is €6.99 one-time.
 
 ---
 
