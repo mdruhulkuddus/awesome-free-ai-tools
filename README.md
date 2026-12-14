@@ -384,6 +384,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[VEED.io](https://www.veed.io)** — Browser editor with AI subtitles, translation and avatars. | Free: 10-min uploads, 720p | Best for: quick subtitling | Catch: watermark; most AI gated.
 - **[Kapwing](https://www.kapwing.com)** — Collaborative browser editor with smart cut. | Free: 4-min videos, 720p | Best for: team social clips | Catch: watermark.
 - **[Canva Video](https://www.canva.com/video-editor)** — Template-driven editing with Magic Edit. | Free: core features, standard exports | Best for: marketers | Catch: best AI needs Canva Pro.
+- **[Vidmoat](https://www.vidmoat.com)** — Hosted AI video editor: describe the edit in chat and review it on a multi-track timeline. | Free: Hobby plan, no card, 3 projects and a monthly allowance of AI credits | Best for: short-form creators who want to review every edit | Catch: free exports are 720p with a small watermark; 4K export needs a paid plan.
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -1411,6 +1411,14 @@
           "free": "Core features, standard exports",
           "bestFor": "Marketers",
           "catch": "Best AI needs Canva Pro."
+        },
+        {
+          "name": "Vidmoat",
+          "url": "https://www.vidmoat.com",
+          "description": "Hosted AI video editor: describe the edit in chat and review it on a multi-track timeline.",
+          "free": "Hobby plan, no card, 3 projects and a monthly allowance of AI credits",
+          "bestFor": "Short-form creators who want to review every edit",
+          "catch": "Free exports are 720p with a small watermark; 4K export needs a paid plan."
         }
       ]
     },
