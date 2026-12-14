@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -987,6 +987,14 @@
           "free": "Free, fully offline",
           "bestFor": "Cross-platform local transcription",
           "catch": "Basic UI."
+        },
+        {
+          "name": "Pepys Transcribe",
+          "url": "https://pepys.co/",
+          "description": "Turns audio and video recordings into editable, timestamped transcripts.",
+          "free": "60 non-expiring minutes once on signup; no card",
+          "bestFor": "Occasional interviews and podcasts",
+          "catch": "Credits do not refill; optional speaker labels use 1.5× credits."
         },
         {
           "name": "TurboScribe",

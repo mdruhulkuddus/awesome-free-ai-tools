@@ -305,6 +305,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Whisper](https://github.com/openai/whisper)** — OpenAI's open-source speech recognition; Large-v3/Turbo are near production-grade. | Free: self-host unlimited | Best for: developers, batch transcription | Catch: needs a GPU for speed.
 - **[MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper)** — Native Mac app wrapping Whisper. | Free: unlimited with Tiny/Base/Small models | Best for: drag-and-drop Mac transcription | Catch: larger models are a one-time paid upgrade (~$29–79).
 - **[Buzz](https://github.com/chidiwilliams/buzz)** — Open-source desktop Whisper for Windows, macOS and Linux. | Free: free, fully offline | Best for: cross-platform local transcription | Catch: basic UI.
+- **[Pepys Transcribe](https://pepys.co/)** — Turns audio and video recordings into editable, timestamped transcripts. | Free: 60 non-expiring minutes once on signup; no card | Best for: occasional interviews and podcasts | Catch: credits do not refill; optional speaker labels use 1.5× credits.
 - **[TurboScribe](https://turboscribe.ai)** — Whisper Large v3 in a web app. | Free: 3 files/day, 30-min cap each | Best for: occasional transcription without installing anything | Catch: daily cap.
 
 ---
