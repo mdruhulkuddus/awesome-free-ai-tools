@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -2965,6 +2965,14 @@
           "free": "100% free, no verification",
           "bestFor": "NHS clinicians",
           "catch": "UK-centric."
+        },
+        {
+          "name": "Health Vietnam",
+          "url": "https://github.com/healthvietnam/healthvietnam.com",
+          "description": "Open 15-language health reference, 5 agent skills, zero-auth Remote MCP, and browser-private clinical calculators.",
+          "free": "100% free, no login or API key (CC BY 4.0)",
+          "bestFor": "Patients, nutritionists, and health AI agents",
+          "catch": "Informational clinical reference, not medical diagnosis."
         }
       ]
     },

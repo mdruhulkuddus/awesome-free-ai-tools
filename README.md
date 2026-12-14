@@ -729,6 +729,7 @@ Listed neutrally — real categories with real user bases.
 - **[Heidi Health](https://www.heidihealth.com)** — AI medical scribe. | Free: "Free Forever" tier with usage limits | Best for: junior doctors and clinical students | Catch: monthly transcript cap.
 - **[Glass AI](https://glass.health)** — Clinical reasoning and differential diagnosis. | Free: limited clinician tier | Best for: DDx practice | Catch: clinicians and trainees only.
 - **[iatroX](https://www.iatrox.com)** — UK guideline-focused clinical AI. | Free: 100% free, no verification | Best for: NHS clinicians | Catch: UK-centric.
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — Open 15-language health reference, 5 agent skills, zero-auth Remote MCP, and browser-private clinical calculators. | Free: 100% free, no login or API key (CC BY 4.0) | Best for: patients, nutritionists, and health AI agents | Catch: informational clinical reference, not medical diagnosis.
 
 ---
 
