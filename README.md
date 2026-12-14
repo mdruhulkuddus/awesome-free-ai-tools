@@ -358,6 +358,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Krea Edit](https://www.krea.ai/edit)** — Inpaint, outpaint and style transfer with Flux Kontext and Nano Banana. | Free: daily compute units | Best for: multi-model comparison | Catch: free outputs are non-commercial.
 - **[Cleanup.pictures](https://cleanup.pictures)** — One-click object and watermark removal. | Free: 720p web version | Best for: quick fixes | Catch: HD paywalled.
 - **[Upscale.media](https://www.upscale.media)** — Quick 4× upscaler with face enhancement. | Free: limited daily | Best for: mobile upscales | Catch: watermark on some exports.
+- **[ClearPix AI](https://clearpixai.com)** — Browser-based photo/video restoration: watermark removal, depixelate, 4K upscaling. | Free: 3/day for guests, no login; free 5-second true-4K video preview, no output watermark | Best for: occasional restoration without a subscription (one-time packs from $2.99) | Catch: free tier capped at 3/day; files auto-delete after 24 hours.
 
 ---
 
@@ -379,7 +380,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** — Professional NLE with Magic Mask, voice isolation and scene-cut detection. | Free: the full professional edition | Best for: serious editors and colorists | Catch: steep learning curve; some neural tools need Studio ($295 one-time).
 - **[CapCut](https://www.capcut.com)** — Full editor with auto-captions, avatars, TTS and background removal. | Free: 1080p export, no watermark on core features | Best for: TikTok, Reels and Shorts | Catch: many AI features moved to Pro; broad ToS licence grant.
 - **[Clipchamp](https://clipchamp.com)** — Microsoft's browser editor with AI voiceover. | Free: unlimited 1080p, no watermark | Best for: Microsoft 365 users and quick web edits | Catch: premium stock is paid.
-- **[Descript](https://www.descript.com)** — Edit video by editing the transcript. | Free: 1 hour transcription/month | Best for: podcasts and interviews | Catch: watermark on some exports; Overdub voice clone is paid.
+- **[Descript](https://www.descript.com)** — Edit video by editing the transcript. | Free: 1 hour transcription/month | Best for: podcasts and interviews | Catch: watermark on some exports.; Overdub voice clone is paid.
 - **[OpusClip](https://www.opus.pro)** — Long video to viral shorts. | Free: 60 min processing/month | Best for: YouTubers repurposing to Shorts | Catch: watermark on free.
 - **[VEED.io](https://www.veed.io)** — Browser editor with AI subtitles, translation and avatars. | Free: 10-min uploads, 720p | Best for: quick subtitling | Catch: watermark; most AI gated.
 - **[Kapwing](https://www.kapwing.com)** — Collaborative browser editor with smart cut. | Free: 4-min videos, 720p | Best for: team social clips | Catch: watermark.
