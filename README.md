@@ -518,6 +518,7 @@ The most generous free LLM APIs for hobbyists and prototypes. **Verify against y
 - **[LocalAI](https://localai.io)** — Self-hosted, OpenAI-compatible API for local models. | Free: MIT | Best for: drop-in API replacement | Catch: setup required.
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — The C/C++ engine powering most of the above. | Free: MIT | Best for: custom builds on CUDA/Metal/Vulkan | Catch: no GUI.
 - **[Msty](https://msty.app)** — Single-binary app with split-chat model comparison. | Free: free personal tier | Best for: side-by-side testing offline | Catch: proprietary; advanced features paid.
+- **[UniqueChat](https://github.com/uniqueopensource/uniquechat)** — Browser interface for compatible Hugging Face models running on the local machine. | Free: open source, no API key for local inference | Best for: Python users who want local chat with attachments | Catch: first model download needs internet; memory requirements vary.
 
 ---
 
