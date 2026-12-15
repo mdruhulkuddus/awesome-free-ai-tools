@@ -358,6 +358,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Krea Edit](https://www.krea.ai/edit)** — Inpaint, outpaint and style transfer with Flux Kontext and Nano Banana. | Free: daily compute units | Best for: multi-model comparison | Catch: free outputs are non-commercial.
 - **[Cleanup.pictures](https://cleanup.pictures)** — One-click object and watermark removal. | Free: 720p web version | Best for: quick fixes | Catch: HD paywalled.
 - **[Upscale.media](https://www.upscale.media)** — Quick 4× upscaler with face enhancement. | Free: limited daily | Best for: mobile upscales | Catch: watermark on some exports.
+- **[AI Upscaler Free](https://aiupscalerfree.com/)** — Free AI image upscaler to 4K with bulk mode for up to 50 images and a dedicated anime mode. | Free: unlimited basic, no sign-up; 5 Pro upscales/day | Best for: bulk and anime upscaling | Catch: Pro quality capped at 5/day.
 
 ---
 
