@@ -358,6 +358,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Krea Edit](https://www.krea.ai/edit)** — Inpaint, outpaint and style transfer with Flux Kontext and Nano Banana. | Free: daily compute units | Best for: multi-model comparison | Catch: free outputs are non-commercial.
 - **[Cleanup.pictures](https://cleanup.pictures)** — One-click object and watermark removal. | Free: 720p web version | Best for: quick fixes | Catch: HD paywalled.
 - **[Upscale.media](https://www.upscale.media)** — Quick 4× upscaler with face enhancement. | Free: limited daily | Best for: mobile upscales | Catch: watermark on some exports.
+- **[SwipeLumi Web Studio](https://swipelumi.com/tools/photo-critique/)** — 5-axis AI photo critique (0–100, S+ to D across horizon, composition, cleanliness, lighting & polish) with companion crowd remover and 4K upscaler. | Free: 3 daily AI critiques with zero sign-up + 20 starter credits on free account | Best for: picking the sharpest shot from travel/burst sets and fixing cluttered photos | Catch: crowd remover and 4K upscaler use starter/paid credits after free signup bonus.
 
 ---
 
