@@ -231,6 +231,7 @@ Browsers with AI built into the chrome itself — a genuinely new 2026 category.
 - **[Research Rabbit](https://www.researchrabbit.ai)** — Visual citation-network explorer. | Free: free core | Best for: finding adjacent and seminal work | Catch: some features moved to paid in a 2025 relaunch.
 - **[SciSpace](https://scispace.com)** — Chat-with-PDF optimized for research papers. | Free: limited daily queries | Best for: reading dense papers | Catch: aggressive upsells.
 - **[Exa](https://exa.ai)** — Neural/embedding web search with an API. | Free: free web UI + small API credits | Best for: developers building semantic search | Catch: API credits are one-time.
+- **[SkipWaitlist](https://skipwaitlist.com/)** — Free community exchange where members leave spare AI invite codes and referral links for invite-gated AI services. | Free: unlimited claims, no account needed, dead codes reported and replaced | Best for: anyone stuck behind an invite wall on a new AI assistant | Catch: stock depends on what members share, so a popular service can sit out of stock for days — vooy, Pana and Airbot were all empty on Dec 15, 2026.
 
 ---
 
