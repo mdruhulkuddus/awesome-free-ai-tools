@@ -659,6 +659,7 @@ Agents that see your screen and control the mouse and keyboard — distinct from
 - **[Quizlet](https://quizlet.com)** — Flashcards plus Q-Chat AI tutor. | Free: flashcards and millions of community sets | Best for: memorization | Catch: Magic Notes and the full AI tutor are in Plus.
 - **[StudyFetch](https://www.studyfetch.com)** — Converts lectures and PDFs into flashcards, quizzes and an AI tutor. | Free: limited uploads | Best for: college students | Catch: meaningful use needs Pro.
 - **[Google Socratic](https://socratic.org)** — Photo-based homework helper. | Free: fully free | Best for: high-schoolers | Catch: Google has folded much of it into Lens/Gemini — possibly winding down.
+- **[JLPT Read](https://jlptread.com/words/furigana)** — AI-assisted Japanese graded reading (N5–N1) with native audio and no-login browser study tools. | Free: unlimited furigana converter, kanji stroke animations, kana charts, printable PDF worksheets & sample stories (no signup) | Best for: Japanese learners (EN/ZH/KO/FR/ES) | Catch: full story library and SRS sync require optional Pro.
 
 ---
 
