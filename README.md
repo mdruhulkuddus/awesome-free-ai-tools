@@ -205,8 +205,7 @@ Three all-round leaders, plus two specialists worth a second tab.
 - **[HuggingChat](https://huggingface.co/chat)** — Open-source chat UI routing to rotating open models. | Free: free with a Hugging Face account | Best for: comparing open models | Catch: lineup rotates; some models rate-limited.
 - **[Duck.ai](https://duck.ai)** — DuckDuckGo's anonymized chat across several third-party models. | Free: free, no account | Best for: privacy-first quick questions | Catch: smaller models, daily caps.
 - **[Pi by Inflection](https://pi.ai)** — Conversational, emotionally supportive assistant with excellent voice. | Free: free | Best for: reflective conversation, language practice | Catch: weak at technical tasks; little development since 2024.
-- **[Poe](https://poe.com)** — Multi-model hub (Claude, GPT, Gemini, open models) on a points system. | Free: daily compute points | Best for: sampling many models in one app | Catch: premium models
-- drain points fast.
+- **[Poe](https://poe.com)** — Multi-model hub (Claude, GPT, Gemini, open models) on a points system. | Free: daily compute points | Best for: sampling many models in one app | Catch: premium models drain points fast.
 
 ---
 
