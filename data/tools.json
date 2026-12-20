@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -1411,6 +1411,14 @@
           "free": "Core features, standard exports",
           "bestFor": "Marketers",
           "catch": "Best AI needs Canva Pro."
+        },
+        {
+          "name": "aiclip",
+          "url": "https://clippingaifree.com/",
+          "description": "Browser-local long-video clipper with audio-peak highlight detection, 9:16 reframing, and desktop FFmpeg batch export commands.",
+          "free": "100% free, no account, no watermark, zero uploads",
+          "bestFor": "Podcasters, YouTubers, and streamers",
+          "catch": "Local audio-energy detection only (no cloud speech-to-text transcripts)."
         }
       ]
     },
