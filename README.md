@@ -194,6 +194,8 @@ Three all-round leaders, plus two specialists worth a second tab.
 
 ## Other chatbots & assistants
 
+- **[Seb AI](https://sebaioffical.lovable.app)** — Browser-based assistant with separate chat, code and image-generation modes in one workspace. | Free: free web chat, no sign-up needed to start | Best for: everyday questions, coding help and text-to-image creation in one place | Catch: smaller independent tool, so published model details and usage limits are less clear than the major assistants.
+
 - **[Microsoft Copilot](https://copilot.microsoft.com)** — Free consumer assistant with web search, image creation and voice, native to Windows and Edge. | Free: free web and app access; limits vary by region | Best for: Windows/Edge users | Catch: features and limits shift by region and aren't published.
 - **[Meta AI](https://www.meta.ai)** — Llama-powered assistant inside WhatsApp, Instagram, Messenger and the web. | Free: free chat and image generation | Best for: people already on Meta apps | Catch: conversations may be used to personalize ads.
 - **[Mistral Le Chat](https://chat.mistral.ai)** — EU-based assistant with web search, Canvas and fast flash answers. | Free: generous free tier, phone verification only | Best for: EU data residency, speed | Catch: reasoning trails frontier models.
@@ -203,7 +205,8 @@ Three all-round leaders, plus two specialists worth a second tab.
 - **[HuggingChat](https://huggingface.co/chat)** — Open-source chat UI routing to rotating open models. | Free: free with a Hugging Face account | Best for: comparing open models | Catch: lineup rotates; some models rate-limited.
 - **[Duck.ai](https://duck.ai)** — DuckDuckGo's anonymized chat across several third-party models. | Free: free, no account | Best for: privacy-first quick questions | Catch: smaller models, daily caps.
 - **[Pi by Inflection](https://pi.ai)** — Conversational, emotionally supportive assistant with excellent voice. | Free: free | Best for: reflective conversation, language practice | Catch: weak at technical tasks; little development since 2024.
-- **[Poe](https://poe.com)** — Multi-model hub (Claude, GPT, Gemini, open models) on a points system. | Free: daily compute points | Best for: sampling many models in one app | Catch: premium models drain points fast.
+- **[Poe](https://poe.com)** — Multi-model hub (Claude, GPT, Gemini, open models) on a points system. | Free: daily compute points | Best for: sampling many models in one app | Catch: premium models
+- drain points fast.
 
 ---
 
