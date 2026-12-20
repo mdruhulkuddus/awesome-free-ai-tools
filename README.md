@@ -204,6 +204,7 @@ Three all-round leaders, plus two specialists worth a second tab.
 - **[Duck.ai](https://duck.ai)** — DuckDuckGo's anonymized chat across several third-party models. | Free: free, no account | Best for: privacy-first quick questions | Catch: smaller models, daily caps.
 - **[Pi by Inflection](https://pi.ai)** — Conversational, emotionally supportive assistant with excellent voice. | Free: free | Best for: reflective conversation, language practice | Catch: weak at technical tasks; little development since 2024.
 - **[Poe](https://poe.com)** — Multi-model hub (Claude, GPT, Gemini, open models) on a points system. | Free: daily compute points | Best for: sampling many models in one app | Catch: premium models drain points fast.
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat with models trained by Seb AI Inc, tools and reasoning supported, API at https://sebaioffical.lovable.app/api/sebaiapi | Free: no sign-up needed; free models S1 Mini, S1, S1 Pro, S2, Coder and S3 | Best for: free chat and API access without an account | Catch: premium S4/S4.1 models are paid.
 
 ---
 
