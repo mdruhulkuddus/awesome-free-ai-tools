@@ -566,6 +566,8 @@ The open frontier is now led by Chinese labs. **Check the licence on the specifi
 
 ## MCP servers & tooling
 
+**[SealedIn MCP](https://sealedin.ai/mcp)** — Model and API-doc discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes. | Free: public read-only MCP, no API key | Best for: agents comparing model routes and token prices | Catch: inference is separate and prepaid; public beta and documented trust assumptions apply.
+
 Model Context Protocol is how assistants connect to tools — new in 2025, now standard.
 
 - **[MCP reference servers](https://github.com/modelcontextprotocol/servers)** — Official open-source servers (filesystem, git, fetch, and more). | Free: MIT | Best for: connecting assistants to real tools | Catch: review security before granting any access.
