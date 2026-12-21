@@ -580,6 +580,7 @@ Model Context Protocol is how assistants connect to tools — new in 2025, now s
 - **[promptfoo](https://www.promptfoo.dev)** — Open-source prompt evaluation and LLM red-teaming. | Free: MIT CLI | Best for: testing prompts in CI | Catch: config-heavy.
 - **[Arize Phoenix](https://phoenix.arize.com)** — Open-source tracing and evaluation. | Free: self-hosted free | Best for: debugging RAG and agent pipelines | Catch: self-host to avoid cloud limits.
 - **[DeepEval](https://github.com/confident-ai/deepeval)** — Pytest-style LLM evaluation. | Free: open source | Best for: Python teams with existing test suites | Catch: the hosted dashboard is paid.
+- **[NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway)** — Verifies signatures and integrity of AI evidence archives locally. | Free: Apache-2.0 CLI, no account or usage quota | Best for: checking exported audit evidence offline | Catch: reads NeoMundi evidence archives and requires Python.
 - **[Opik](https://www.comet.com/site/products/opik)** — Comet's open-source LLM observability. | Free: open source + free cloud tier | Best for: tracing and evals together | Catch: cloud tier has limits.
 
 ---
