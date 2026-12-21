@@ -477,6 +477,7 @@ Splitting a finished track into vocals, drums, bass and instruments. Mature, and
 
 ## AI-powered dev tools
 
+- **[AI Panel](https://github.com/ai-dashboad/ai-panel)** — MIT-licensed self-hosted AI API gateway / token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. | Free: MIT, self-hosted | Best for: teams routing and metering LLM API traffic | Catch: upstream model usage stays on the provider accounts you connect.
 - **[Google Antigravity](https://antigravity.google)** — Google's agentic dev platform; the `agy` CLI **replaced Gemini CLI** for individuals in June 2026. | Free: free public beta with a Google account | Best for: Gemini-native agentic workflows | Catch: preview-stage; limits can change without notice.
 - **[Zed](https://zed.dev)** — Rust-native GPU-rendered collaborative editor with an agent panel. | Free: Personal tier $0; editor is GPL v3; BYOK is unlimited | Best for: performance (120fps) and real-time multiplayer | Catch: ~700 extensions vs VS Code's 50K; hosted AI is capped.
 - **[Aider](https://aider.chat)** — Open-source git-aware terminal pair programmer. | Free: tool is free, BYOK any LLM | Best for: transparent multi-file edits via diffs | Catch: you pay API costs.
