@@ -396,6 +396,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Meta MusicGen / AudioCraft](https://github.com/facebookresearch/audiocraft)** — Open-weight instrumental generation. | Free: open source, unlimited self-hosted | Best for: developers | Catch: non-commercial weights licence; needs a GPU.
 - **[Riffusion](https://www.riffusion.com)** — Full songs with stems and inpainting. | Free: daily credits, royalty-free outputs | Best for: quick licensed tracks | Catch: vocal quality trails Suno; product is rebranding.
 - **[Boomy](https://boomy.com)** — Three-click songs with one-click Spotify distribution. | Free: limited daily songs | Best for: beginners chasing micro-royalties | Catch: Boomy takes a royalty cut.
+- **[Grok Music](https://grokmusic.io)** — Multi-engine AI song generator (Suno V6, MiniMax, Mureka) with vocal covers, track extension, and stem splitting. | Free: 20 welcome credits (no card) | Best for: testing vocal songs and AI covers in one workspace | Catch: paid credits or subscription required for ongoing generation (packs from $4.99, plans from $9.99/mo).
 - ⚠️ **Udio** — **downloads disabled on every plan since Oct 2025** (UMG settlement) and still off. You can generate and stream but cannot export anything. Fails "usable for real work" — use Suno or local models.
 
 ---
