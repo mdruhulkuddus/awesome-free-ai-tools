@@ -485,6 +485,7 @@ Splitting a finished track into vocals, drums, bass and instruments. Mature, and
 - **[Warp Free](https://www.warp.dev)** — AI terminal with agent mode and command suggestions. | Free: Warp AI included, rate-limited | Best for: replacing iTerm/Terminal | Catch: closed-source; small AI allowance.
 - **[Raycast + Raycast AI](https://www.raycast.com)** — Mac launcher with 1,500+ extensions. | Free: launcher free + limited AI messages | Best for: macOS keyboard-driven productivity | Catch: unlimited AI needs Pro ($8/mo).
 - ⚠️ **Claude Code** — needs Pro or API billing; **not on Claude Free**. Occasional guest passes and OSS programmes exist, but there's no permanent free route.
+- **[JevModel](https://jevmodel.org/)** — Independent multi-model System One decision API, Playground, Batch runner, and Remote MCP (`/mcp`) for typed `choice`/`score`/`noul`/`box` judgments across 11 decision models. | Free: 100,000 input tokens on sign-in (output always `$0`) on Jev 1.14 & 1.13 + 3 trials across 9 paid models | Best for: ticket routing, guardrails, and LLM triage | Catch: not affiliated with upstream model labs; higher volume uses permanent packs from $3.90.
 
 ---
 
