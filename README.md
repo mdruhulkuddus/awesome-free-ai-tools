@@ -231,6 +231,7 @@ Browsers with AI built into the chrome itself — a genuinely new 2026 category.
 - **[Research Rabbit](https://www.researchrabbit.ai)** — Visual citation-network explorer. | Free: free core | Best for: finding adjacent and seminal work | Catch: some features moved to paid in a 2025 relaunch.
 - **[SciSpace](https://scispace.com)** — Chat-with-PDF optimized for research papers. | Free: limited daily queries | Best for: reading dense papers | Catch: aggressive upsells.
 - **[Exa](https://exa.ai)** — Neural/embedding web search with an API. | Free: free web UI + small API credits | Best for: developers building semantic search | Catch: API credits are one-time.
+- **[FreeAIFind](https://freeaifind.com/)** — Curated directory indexing AI tools with genuinely usable free tiers and open-source self-hosting options. | Free: 100% free directory, no account required | Best for: finding verified free-tier and freemium AI software | Catch: catalogs free-tier tools rather than enterprise-only suites.
 
 ---
 
