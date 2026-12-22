@@ -40,6 +40,7 @@ A curated, opinionated list of the best **genuinely free** AI tools available ri
 ## Table of contents
 
 - [🔥 Trending now](#-trending-now)
+- [CRMforAgents.ai](https://crmforagents.ai) - AI-native CRM built for AI agents with scoped per-agent keys, approval gates for risky writes, full change log with undo, REST API, and MCP server.
 - [🌟 Top AI chatbots](#-top-ai-chatbots)
   - [The Top 3](#the-top-3)
   - [Strong alternatives](#strong-alternatives)
