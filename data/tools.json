@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -2291,6 +2291,14 @@
           "free": "Free browsing and installs",
           "bestFor": "Discovering servers",
           "catch": "Third-party server quality and safety vary widely."
+        },
+        {
+          "name": "Instaseer MCP",
+          "url": "https://www.instaseer.com/mcp",
+          "description": "Compare public Instagram accounts in an AI assistant with links to the original posts.",
+          "free": "3 checks per day, up to 25 posts each, no card",
+          "bestFor": "Checking differences in posting frequency and formats",
+          "catch": "Requires OAuth and a separate free collection grant. The web app shares the daily limit."
         }
       ]
     },

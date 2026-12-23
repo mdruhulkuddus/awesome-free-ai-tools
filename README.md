@@ -572,6 +572,7 @@ Model Context Protocol is how assistants connect to tools — new in 2025, now s
 - **[FastMCP](https://gofastmcp.com)** — Python framework for building MCP servers fast. | Free: open source | Best for: building custom servers | Catch: Python-only.
 - **[MCP Inspector](https://github.com/modelcontextprotocol/inspector)** — Official debugging UI for MCP servers. | Free: open source | Best for: MCP developers | Catch: dev-only tool.
 - **[Smithery](https://smithery.ai)** — Registry and hosting for MCP servers. | Free: free browsing and installs | Best for: discovering servers | Catch: third-party server quality and safety vary widely.
+- **[Instaseer MCP](https://www.instaseer.com/mcp)** — Compare public Instagram accounts in an AI assistant with links to the original posts. | Free: 3 checks per day, up to 25 posts each, no card | Best for: checking differences in posting frequency and formats | Catch: requires OAuth and a separate free collection grant. The web app shares the daily limit.
 
 ---
 
