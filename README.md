@@ -572,7 +572,7 @@ Model Context Protocol is how assistants connect to tools — new in 2025, now s
 - **[FastMCP](https://gofastmcp.com)** — Python framework for building MCP servers fast. | Free: open source | Best for: building custom servers | Catch: Python-only.
 - **[MCP Inspector](https://github.com/modelcontextprotocol/inspector)** — Official debugging UI for MCP servers. | Free: open source | Best for: MCP developers | Catch: dev-only tool.
 - **[Smithery](https://smithery.ai)** — Registry and hosting for MCP servers. | Free: free browsing and installs | Best for: discovering servers | Catch: third-party server quality and safety vary widely.
-- **[Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp)** — Offline stdio MCP server, CLI (\`sophon-pdf-audit\`), GitHub Action, and \`pre-commit\` hook that detects failed PDF redactions, metadata leaks, and incremental-save history locally before documents enter LLM or RAG workflows. | Free: MIT open source, zero API keys or file uploads | Best for: security-conscious RAG, CI, and MCP agent pipelines | Catch: deterministic static auditor only (does not rewrite PDFs; pair with \`qpdf\` or \`mat2\` to sanitize).
+- **[Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp)** — Offline stdio MCP server, CLI (`sophon-pdf-audit`), GitHub Action, and `pre-commit` hook that detects failed PDF redactions, metadata leaks, and incremental-save history locally before documents enter LLM or RAG workflows. | Free: MIT open source, zero API keys or file uploads | Best for: security-conscious RAG, CI, and MCP agent pipelines | Catch: deterministic static auditor only (does not rewrite PDFs; pair with `qpdf` or `mat2` to sanitize).
 
 ---
 
