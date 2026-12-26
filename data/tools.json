@@ -2725,6 +2725,14 @@
           "free": "Final answers",
           "bestFor": "Quick answer checks",
           "catch": "Steps paywalled."
+        },
+        {
+          "name": "I'm Nene",
+          "url": "https://nene.im/",
+          "description": "26 fact-checked interesting facts paired with interactive HTML5 3D science simulators and dual explanations (ages 5 and 10+).",
+          "free": "Completely free — no login, no credit card",
+          "bestFor": "Kids, classrooms, and visual STEM learning",
+          "catch": "Browser-based interactive labs only; no downloadable offline app."
         }
       ]
     },
