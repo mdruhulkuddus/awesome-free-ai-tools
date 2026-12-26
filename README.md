@@ -718,6 +718,8 @@ Listed neutrally — real categories with real user bases.
 - **[Stock Analysis / Fiscal.ai](https://stockanalysis.com)** — Free financial data plus an AI research copilot. | Free: free data, limited AI prompts | Best for: retail investors | Catch: deep AI chat is in Pro.
 - **[Magnifi](https://magnifi.com)** — Conversational investing assistant. | Free: limited queries | Best for: natural-language portfolio discovery | Catch: US-only; brokerage upsell.
 
+- **[Shuka Planet](https://shukaplanet.com/products/chatgpt-plus/)** — AI subscription price-comparison reports (ChatGPT Plus/Claude/Gemini/Grok) with per-quote warranty terms, check timestamps and a no-key JSON API / llms.txt. | Free: full reports, API and llms.txt, no sign-up or card | Best for: checking what an AI subscription actually costs before paying | Catch: Chinese-language site; quotes are third-party reseller prices that change often, and the operator also sells subscriptions (own quote labelled, price-only ranking).
+
 > The free AI-finance space is thin — most quality tools are trials in disguise.
 
 ---
