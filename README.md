@@ -678,6 +678,7 @@ Agents that see your screen and control the mouse and keyboard — distinct from
 - **[AlsoAsked](https://alsoasked.com)** — People-Also-Ask query-fan-out tree visualizer. | Free: 3 searches/day, no card | Best for: GEO and AI-search content planning | Catch: daily cap.
 - **[AnswerThePublic](https://answerthepublic.com)** — Question-cluster visualizer. | Free: 3 daily credits | Best for: brainstorming topical clusters | Catch: paid for volume.
 - **[Copy.ai](https://www.copy.ai)** — GTM content generator. | Free: 2,000 chat words/month + 200 workflow credits | Best for: short marketing copy | Catch: enterprise pivot.
+- **[Sofia](https://www.sofia-post.com/en)** — Drafts social captions from photos and schedules posts. | Free: 4 posts per network per month, no card | Best for: small shops posting from WhatsApp | Catch: higher publishing volume requires a paid plan.
 - **[Writesonic Free](https://writesonic.com)** — SEO and GEO content platform. | Free: ~10,000 words/month | Best for: light blogging | Catch: the free tier has shrunk.
 
 > ⚠️ **Frase, Surfer SEO and Keyword Insights** have **no real free tier** — trials only.
