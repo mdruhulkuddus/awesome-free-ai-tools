@@ -282,6 +282,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Capacities](https://capacities.io)** — Object-based notes where people, projects and ideas are first-class types. | Free: generous free plan | Best for: relational knowledge work | Catch: the AI assistant needs Pro.
 - **[Notion Free](https://www.notion.com)** — All-in-one docs, wikis and databases. | Free: unlimited blocks for one member, 5 MB uploads, 7-day history, 10 guests, **Notion AI trial only** | Best for: solo planning | Catch: ongoing Notion AI now requires Business ($20/member/mo); a 1,000-block cap applies once a second member joins.
 - **[Gemini Notebook](https://notebook.google)** — Doubles as a second brain for source documents. | Free: see Research | Best for: synthesizing reading | Catch: not a general note app.
+- **[ChatGPT Subscription Calculator](https://oachong.com/tools/subscription-calculator/)** — Free browser calculator for ChatGPT Plus/Pro expiry dates, total/monthly/daily cost, and Codex credit estimates; inputs stay in your browser. | Free: fully free, no sign-up | Best for: planning a ChatGPT subscription renewal | Catch: Chinese-language UI; operated by 欧安AI充值 (oachong.com), which also sells paid ChatGPT top-ups (Plus ¥139/mo, Pro ¥699/¥1,499/¥3,799/mo, Codex credits from ¥75, WeChat upup4949) — the calculator itself charges nothing.
 
 ---
 
