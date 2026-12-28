@@ -484,6 +484,7 @@ Splitting a finished track into vocals, drums, bass and instruments. Mature, and
 - **[Goose](https://block.github.io/goose)** — Block's open-source local agent framework with MCP. | Free: Apache 2.0, works with Ollama | Best for: extensible local automation | Catch: more framework than polished product.
 - **[Warp Free](https://www.warp.dev)** — AI terminal with agent mode and command suggestions. | Free: Warp AI included, rate-limited | Best for: replacing iTerm/Terminal | Catch: closed-source; small AI allowance.
 - **[Raycast + Raycast AI](https://www.raycast.com)** — Mac launcher with 1,500+ extensions. | Free: launcher free + limited AI messages | Best for: macOS keyboard-driven productivity | Catch: unlimited AI needs Pro ($8/mo).
+- **[FreeQuota](https://freequota.pages.dev/)** — Directory of 628 AI and developer services with verified free tiers, limits, card requirements and expiry. | Free: full directory and MIT dataset, no account or card | Best for: finding a $0 API or dev service and checking the catch before you build on it | Catch: a directory, not a model API itself; limits change, so source pages are re-checked daily and flagged changes wait for human re-verification.
 - ⚠️ **Claude Code** — needs Pro or API billing; **not on Claude Free**. Occasional guest passes and OSS programmes exist, but there's no permanent free route.
 
 ---
