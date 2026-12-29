@@ -358,6 +358,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Krea Edit](https://www.krea.ai/edit)** — Inpaint, outpaint and style transfer with Flux Kontext and Nano Banana. | Free: daily compute units | Best for: multi-model comparison | Catch: free outputs are non-commercial.
 - **[Cleanup.pictures](https://cleanup.pictures)** — One-click object and watermark removal. | Free: 720p web version | Best for: quick fixes | Catch: HD paywalled.
 - **[Upscale.media](https://www.upscale.media)** — Quick 4× upscaler with face enhancement. | Free: limited daily | Best for: mobile upscales | Catch: watermark on some exports.
+- **[PhotoToLaser](https://www.phototolaser.com)** — Free 100% browser-based laser engraving photo prep tool with 1-bit Jarvis dithering, dark-substrate auto-invert, and 16-bit 3D relief depth maps. | Free: unlimited client-side processing, no account | Best for: LightBurn, xTool, diode & fiber laser makers | Catch: runs locally in browser memory, so very large 8K photos depend on device RAM.
 
 ---
 
