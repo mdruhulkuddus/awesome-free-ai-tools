@@ -1,6 +1,6 @@
 {
   "meta": {
-    "totalTools": 290,
+    "totalTools": 291,
     "totalCategories": 46,
     "lastUpdated": "2026-11-06",
     "repoUrl": "https://github.com/mdruhulkuddus/awesome-free-ai-tools"
@@ -1242,6 +1242,14 @@
           "free": "HD downloads available",
           "bestFor": "E-commerce and bulk product shots",
           "catch": "Inconsistent on fine hair."
+        },
+        {
+          "name": "Remove Bg",
+          "url": "https://remove-bg.cc/?utm_source=github&utm_medium=referral&utm_campaign=cutout_examples&utm_content=mdruhulkuddus-awesome-free-ai-tools",
+          "description": "Remove a photo background and save a transparent PNG.",
+          "free": "Watermark-free downloads up to 500 px on the long side",
+          "bestFor": "Small product thumbnails",
+          "catch": "Daily download limits may apply and HD costs credits"
         },
         {
           "name": "Adobe Firefly Generative Fill",
