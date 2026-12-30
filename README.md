@@ -297,7 +297,6 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Tactiq](https://tactiq.io)** — Browser-based live captioning plus summaries. | Free: limited monthly transcripts via Chrome extension | Best for: Google Meet power users | Catch: AI summaries capped on free.
 - **[Cotton](https://www.heycotton.app/meeting-notes)** — Takes meeting notes without a bot joining the call and gives each person a page with their own promises. | Free: 1,000 free credits once, no card | Best for: teams, managers and consultants | Catch: free credits do not renew; paid plans from $15/month.
 
-
 ---
 
 ## Translation & speech-to-text
