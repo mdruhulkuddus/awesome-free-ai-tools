@@ -206,6 +206,7 @@ Three all-round leaders, plus two specialists worth a second tab.
 - **[Poe](https://poe.com)** — Multi-model hub (Claude, GPT, Gemini, open models) on a points system. | Free: daily compute points | Best for: sampling many models in one app | Catch: premium models drain points fast.
 
 ---
+| **[Alook](https://alook.ai/ai-team-chat)** | Open-source (Apache-2.0) multiplayer AI team chat for teams, clients & local coding agents (Claude Code, Codex, OpenCode) | Free forever ($0/seat, unlimited humans, 3 bots/1 machine) |
 
 ## AI browsers & browser agents
 
