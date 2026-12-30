@@ -370,6 +370,7 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 - **[Vidu Q3](https://www.vidu.com)** — Multi-shot clips with reference consistency and audio sync. | Free: monthly credits | Best for: narrative shorts and character consistency | Catch: watermark; limited allocation.
 - **[Wan 2.2 / LTX-2](https://github.com/Wan-Video)** — Open-weight video models you can run locally. | Free: open weights, unlimited, commercial use permitted | Best for: no-cap production and privacy | Catch: needs ~24 GB VRAM.
 - **[Runway Gen-4.5](https://runwayml.com)** — Best camera controls in the business. | Free: one-time starter credits | Best for: trying professional camera moves | Catch: credits never refresh — effectively a trial.
+- **[Mind Forge AI](https://mindforgeai.app/free-image-to-video)** — Free browser-based AI image-to-video and text-to-video generator: animate a photo into a 5-second 24 fps H.264 MP4 with native AI sound and no watermark. | Free: no sign-up or credit card required, plus 30 free trial credits on sign-in | Best for: quick photo-to-video and text-to-video clips without watermarks | Catch: 5-second clip length; sign-in required for the 30 trial credits.
 - ⚠️ **Google Veo** — **no longer on Gemini Free.** Video generation now starts at AI Plus ($4.99/mo).
 
 ---
