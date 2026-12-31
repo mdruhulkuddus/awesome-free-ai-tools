@@ -204,6 +204,7 @@ Three all-round leaders, plus two specialists worth a second tab.
 - **[Duck.ai](https://duck.ai)** — DuckDuckGo's anonymized chat across several third-party models. | Free: free, no account | Best for: privacy-first quick questions | Catch: smaller models, daily caps.
 - **[Pi by Inflection](https://pi.ai)** — Conversational, emotionally supportive assistant with excellent voice. | Free: free | Best for: reflective conversation, language practice | Catch: weak at technical tasks; little development since 2024.
 - **[Poe](https://poe.com)** — Multi-model hub (Claude, GPT, Gemini, open models) on a points system. | Free: daily compute points | Best for: sampling many models in one app | Catch: premium models drain points fast.
+- **[DailyFate](https://dahdaw213.github.io/dailyfate-site/app/)** — Bilingual (EN/ZH) local-first mindfulness and daily reflection PWA with 4 adaptive companion voices, 2-minute atomic habits, and 2027 3-card tarot/rune/I Ching draws. | Free: unlimited local check-ins, 4 local companion voices, habits, and daily draws with no signup | Best for: private daily calm and 2027 intention resets | Catch: optional cloud LLM chat requires your own API key; Days 2–7 of guided journeys are paid.
 
 ---
 
