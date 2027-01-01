@@ -678,6 +678,7 @@ Agents that see your screen and control the mouse and keyboard — distinct from
 - **[AlsoAsked](https://alsoasked.com)** — People-Also-Ask query-fan-out tree visualizer. | Free: 3 searches/day, no card | Best for: GEO and AI-search content planning | Catch: daily cap.
 - **[AnswerThePublic](https://answerthepublic.com)** — Question-cluster visualizer. | Free: 3 daily credits | Best for: brainstorming topical clusters | Catch: paid for volume.
 - **[Copy.ai](https://www.copy.ai)** — GTM content generator. | Free: 2,000 chat words/month + 200 workflow credits | Best for: short marketing copy | Catch: enterprise pivot.
+- **[whichprogram MCP](https://www.whichprogram.com/mcp/help)** - Compare affiliate commissions and cookie windows by country in an MCP client. | Free: no signup or API key, 120 requests per IP and 1,200 total per minute at each Cloudflare location | Best for: publishers choosing affiliate programs | Catch: filtered, read-only catalog with up to 10 results per search page.
 - **[Writesonic Free](https://writesonic.com)** — SEO and GEO content platform. | Free: ~10,000 words/month | Best for: light blogging | Catch: the free tier has shrunk.
 
 > ⚠️ **Frase, Surfer SEO and Keyword Insights** have **no real free tier** — trials only.
