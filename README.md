@@ -709,6 +709,7 @@ Listed neutrally — real categories with real user bases.
 - **[PromptHero](https://prompthero.com)** — Image and text prompt search across Midjourney, SD and ChatGPT. | Free: browse and search | Best for: image-generation inspiration | Catch: Academy courses are paid.
 - **[FlowGPT](https://flowgpt.com)** — Community prompt marketplace with an in-site runner. | Free: browse and run | Best for: discovering prompt patterns | Catch: quality varies wildly.
 - **[Snack Prompt](https://snackprompt.com)** — Curated prompt community. | Free: browse, upvote, save | Best for: vetted business prompts | Catch: smaller library; activity has slowed.
+- **[DSH Explore](https://dshapp.ai/templates?lang=en#dashboard)** — Frontend prompts with interactive examples and checks for the output. | Free: copy prompts and download sample data without an account | Best for: testing an AI-built dashboard | Catch: generating code requires a separate AI tool that may charge.
 
 ---
 
